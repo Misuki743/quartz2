@@ -24,3 +24,6 @@ Just some reflection on problems
 
 > [!ucup5-5G]- ucup5-5G Graph Reconstruction
 > ![[problems/ucup5-5G]]
+
+> [!ucup3-16I]- ucup3-16I Bingo
+> ![[problems/ucup3-16I]]
