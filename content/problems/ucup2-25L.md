@@ -39,7 +39,7 @@ Assume we have $X$ trees with one node. When picking a node at $i$-th step and a
 >
 > - pick a ball from the bag uniformly random, put $M$ balls with same color back.
 >
-> **claim.** The probability that we pick a red ball at $i$-th step is $\frac{a}{a + b}$.
+> **claim.** The probability that we pick a red ball at any step is $\frac{a}{a + b}$.
 >
 > > [!proof]- proof
 > >
