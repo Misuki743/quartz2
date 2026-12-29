@@ -30,3 +30,6 @@ Just some reflection on problems
 
 > [!ucup1-13L]- ucup1-13L 5
 > ![[problems/ucup1-13L]]
+
+> [!ucup2-10D]- ucup2-10D A Simple MST Problem
+> ![[problems/ucup2-10D]]
