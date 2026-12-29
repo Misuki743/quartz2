@@ -39,4 +39,4 @@ Then after all $v$ are considered, the result is a spanning forest where the set
 > >
 > And for any edge $(u, v)$ satisfy the aforementioned condition, it is the unique maximum on the cycle $C = \{u, v, p\}$, and thus the claim holds by applying cycle property directly.
 
-Note. Once the POSET is define properly, it become obvious that connect each element to an optimal smaller element won't produce an cycle and why we should connect the bottomost elements to $p$.
+Note. By defining the POSET properly, it gives a more clear image on how the MST is constructed, and it become obvious that connect each element to an optimal smaller element won't produce cycles and why connecting the bottomost elements to $p$ is optimal.
